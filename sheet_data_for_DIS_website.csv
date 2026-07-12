@@ -1,0 +1,36 @@
+Section,Item,Value
+Brand,Company Name,Daksh Integration Software (DIS)
+Brand,Tagline,Connect Every Business Software with Your Accounting Software
+Brand,Description,Premium accounting integration software for fast, reliable data flow between POS, PMS, ERP, and accounting systems.
+Hero,Headline,Connect Every Business Software with Your Accounting Software
+Hero,Subheadline,Automatically transfer sales, purchase, receipt, payment, journal, credit notes, debit notes, inventory, customers, vendors, and more into your accounting software with a single click.
+Hero,Primary CTA,Book Free Demo
+Hero,Secondary CTA,Call Now
+Value Proposition,Title,Automate every integration and eliminate manual accounting entry
+Value Proposition,Description,Reduce reconciliation time, improve accuracy, and keep financial data synchronized across your business systems.
+Integrations,Title,Integration Software We Have Built
+Integrations,Description,Modern connectors for the world’s most trusted business systems across accounting, ERP, POS, and PMS platforms.
+Integrations,List,Tally Prime; Zoho Books; QuickBooks; SAP Business One; Sage 50; Retail POS
+Supported Imports,Title,Supported imports and automation
+Supported Imports,Description,Sync invoices, expenses, receipts, payments, journals, stock movements, customer and vendor records automatically.
+Supported Imports,List,Sales; Purchase; Journal; Payment; Receipt; Credit Notes; Debit Notes; Stock; Items; Customers; Vendors
+Features,Title,Build a complete accounting connector ecosystem
+Features,List,Real-time sync; Scheduled imports; Error validation; Multi-company support; Custom mappings; Secure data transfer
+Pricing,Plan 1,Starter
+Pricing,Plan 1 Details,Core integration workflows and basic automation
+Pricing,Plan 2,Business
+Pricing,Plan 2 Details,Expanded connectors, reporting, and support
+Pricing,Plan 3,Premium
+Pricing,Plan 3 Details,Full automation, inventory, and payments sync
+Pricing,Plan 4,Enterprise
+Pricing,Plan 4 Details,Custom implementation, API access, and dedicated support
+Contact,Phone,+91 8758471389
+Contact,Email,manish.tanna123@gmail.com
+Contact,Location,Surat, Gujarat, India
+Contact,WhatsApp,https://wa.me/918758471389
+Form,Submission Endpoint,https://formspree.io/f/{your-form-id}
+Form,Hidden Subject,New demo request from Daksh Integration Software
+Form,Fields,Name; Company; Email; Phone; Software currently used; Message
+Form,Success Message,Thanks! Your demo request has been sent. We’ll be in touch soon.
+Notes,Reminder,Replace {your-form-id} with actual Formspree form ID before deployment.
+Instructions,Sheet Copy,Copy all rows into the shared Google Sheet starting at the top-left cell.
